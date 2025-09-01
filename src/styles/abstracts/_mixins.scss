@@ -1,0 +1,9 @@
+/// Responsive breakpoint manager
+/// @param {string} $breakpoint - Breakpoint name (mobile-small, mobile, tablet-portrait, tablet-landscape, small-desktop, medium-desktop, large-desktop, xlarge-desktop)
+/// @example scss - Usage
+///   .element {
+///     width: 100%;
+///     @include respond(tablet-portrait) {
+///       width: 50%;
+///     }
+///   }

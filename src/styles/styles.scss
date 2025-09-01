@@ -1,0 +1,40 @@
+/* You can add global styles to this file, and also import other style files */
+
+@use "abstracts/variables" as *;
+@use "abstracts/mixins" as *;
+
+//EXAMPLE FOR ADD A FONTS
+
+// @font-face {
+//   font-family: "Inter";
+//   font-style: normal;
+//   font-weight: 400;
+//   font-display: swap;
+//   src: url("../fonts/inter-v19-latin-regular.woff2") format("woff2");
+// }
+
+
+
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+html {
+  font-size: 10px;
+  //TODO found and add a font
+
+  // font-family: "Inter", sans-serif;
+}
+
+body {
+  height: 100dvh;
+  overflow: auto;
+}
+
+.kill-overflow {
+  overflow: hidden;
+}
